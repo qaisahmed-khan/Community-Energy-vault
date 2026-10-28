@@ -1,0 +1,23 @@
+{
+  "status": "INCOMPLETE",
+  "localChecks": "PASS",
+  "contractTests": 14,
+  "pythonTests": {
+    "tests": 30,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "cleanSetup": true,
+  "bpmnValid": true,
+  "dashboard": "http://127.0.0.1:8501",
+  "processes": {
+    "node": 20988,
+    "app": 24784
+  },
+  "remaining": [
+    "Sepolia HTTPS RPC and faucet funding; confirmed public route and dashboard evidence",
+    "Required official toolbox pulls aes-js 4.0.0-beta.5; strict no-prerelease policy unresolved"
+  ],
+  "resume": "scripts/run-sepolia.ps1"
+}

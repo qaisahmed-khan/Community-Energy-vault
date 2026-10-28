@@ -1,0 +1,2 @@
+{"chainId":31337,"contract":true,"dependencies":{"eth-account":"0.14.0","hypothesis":"6.170.12","numpy":"2.5.4","pandas":"3.1.0","plotly":"7.1.0","pydantic":"2.14.1","pytest":"9.2.0","python-dotenv":"1.2.4","streamlit":"1.66.1","web3":"8.0.0"},"python":"3.12.14","secrets":"redacted","signers":13}
+

@@ -1,0 +1,31 @@
+
+> community-energy-vault@1.0.0 test
+> hardhat test
+
+No contracts to compile
+
+Running Solidity tests
+
+
+Running node:test tests
+
+  CommunityEnergyVault real EVM
+    ✔ constructor identities, defaults, unknown year and invalid constructors (853ms)
+    ✔ ABI has exactly the eleven approved mutation routes and no payable route
+    ✔ every mutation rejects a funded outsider, preserving complete community/vault state
+    ✔ G1 partial receipt, duplicate/overpayment, rounding and atomic invalid batch
+    ✔ G2 reserves exact annual shares, receipt freeze, payouts once and opens next year (92ms)
+    ✔ G4 7 yes votes and exact activation barrier
+    ✔ G4 8 yes votes and exact activation barrier
+    ✔ G5 approved correction freezes target and uses original monthly rule
+    ✔ duplicate ballots, deadline boundary, rule bounds and operator ballots
+    ✔ zero eligible weights retain cash; old debts can pay in next OPEN year
+    ✔ on-chain largest remainders agree with G3 and ties favor H01 (89ms)
+    ✔ future January rule survives annual close and zero-pool close
+    ✔ correction reads historical version after activation and blocks annual preparation (90ms)
+    ✔ zero operation IDs and direct ETH are rejected; namespaces remain independent
+
+
+14 passing (14 nodejs)
+
+

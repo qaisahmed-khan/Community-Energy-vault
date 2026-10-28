@@ -1,0 +1,7 @@
+
+> community-energy-vault@1.0.0 build
+> hardhat build && node scripts/export-abi.mjs
+
+No contracts to compile
+Exported ABI; runtime 13667 bytes (limit 24576)
+

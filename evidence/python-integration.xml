@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="9" time="146.788" timestamp="2026-10-28T12:24:46.838338+01:00" hostname="DESKTOP-OKOJ92A"><testcase classname="tests.test_integration" name="test_real_golden" time="56.012" /><testcase classname="tests.test_integration" name="test_g1_idempotency_concurrency_restart" time="0.658"><failure message="ValueError: Intent payload mismatch">tests\test_integration.py:25: in test_g1_idempotency_concurrency_restart
+    results=[f.result() for f in futures]
+             ^^^^^^^^^^
+..\..\..\..\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py:449: in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+..\..\..\..\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py:401: in __get_result
+    raise self._exception
+..\..\..\..\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\concurrent\futures\thread.py:59: in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\cev\service.py:89: in settle
+    payload={'canonical':canonical,'salt':salt.hex(),'hash':hexstr(Web3.keccak(salt+dumps(canonical).encode()))}
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\cev\service.py:22: in tx
+    def tx(self,method,args,signer,intent=None):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\cev\chain.py:83: in send
+    if old['deployment']!=self.manifest['deployment_uuid'] or old['method']!=method or old['args']!=dumps(args) or old['signer']!=self.accounts[signer].address: raise ValueError('Intent payload mismatch')
+                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   ValueError: Intent payload mismatch</failure></testcase><testcase classname="tests.test_integration" name="test_failed_simulations_and_projection_rebuild" time="1.175" /><testcase classname="tests.test_integration" name="test_stale_deployment_and_wrong_chain" time="0.610" /><testcase classname="tests.test_integration" name="test_recovery_after_signed_and_mined" time="0.849" /><testcase classname="tests.test_integration" name="test_simulator_through_service" time="1.706" /><testcase classname="tests.test_integration" name="test_governance_and_adjustment" time="3.913" /><testcase classname="tests.test_dashboard" name="test_all_pages_and_signer" time="77.989"><failure message="RuntimeError: AppTest script run timed out after 60(s)">tests\test_dashboard.py:9: in test_all_pages_and_signer
+    a=app(); assert not a.exception
+      ^^^^^
+tests\test_dashboard.py:5: in app
+    def app(): return AppTest.from_file(str(ROOT/'app/Home.py'),default_timeout=60).run()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\streamlit\testing\v1\app_test.py:643: in run
+    return self._tree.run(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\streamlit\testing\v1\element_tree.py:3870: in run
+    result = self._runner._run(widget_states, timeout=timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\streamlit\testing\v1\app_test.py:547: in _run
+    self._tree = script_runner.run(
+.venv\Lib\site-packages\streamlit\testing\v1\local_script_runner.py:183: in run
+    require_widgets_deltas(self, timeout)
+.venv\Lib\site-packages\streamlit\testing\v1\local_script_runner.py:247: in require_widgets_deltas
+    raise RuntimeError(err_string)
+E   RuntimeError: AppTest script run timed out after 60(s)</failure></testcase><testcase classname="tests.test_dashboard" name="test_invalid_and_valid_monthly_action" time="2.137" /></testsuite></testsuites>

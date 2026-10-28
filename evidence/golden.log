@@ -1,0 +1,2 @@
+{"block":1014,"deployment":"302dfa5d-faee-4281-b498-4049799fc4c9","invariants":["cash conservation","reservation bounds","invoices","monthly arithmetic","annual credits","largest remainders","payout sums"],"ok":true,"payoutsCents":7200,"receiptsCents":7200,"reservedCents":0,"vaultCents":0}
+

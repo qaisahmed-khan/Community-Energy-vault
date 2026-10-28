@@ -1,0 +1,17 @@
+{
+  "name": "community-energy-vault",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "hardhat build && node scripts/export-abi.mjs",
+    "test": "hardhat test",
+    "node": "hardhat node --hostname 127.0.0.1"
+  },
+  "devDependencies": {
+    "hardhat": "3.21.1",
+    "@nomicfoundation/hardhat-toolbox-viem": "5.0.7",
+    "viem": "2.57.12",
+    "typescript": "5.9.3"
+  }
+}

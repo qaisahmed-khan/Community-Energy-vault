@@ -1,0 +1,21 @@
+{
+  "status": "SEPOLIA_PENDING",
+  "reason": "Configure HTTPS RPC; fund the thirteen separate demo signers with faucet test ETH. No public deployment attempted without funded credentials.",
+  "addresses": {
+    "H01": "0xD8D35C277E1e4DE8C231F0a1b0785b2BED897f2E",
+    "H02": "0x7798beC9003B1763045438716eFDfdA1296af249",
+    "H03": "0x88123f30f42467cf755fE0527FeDa558038E6F9c",
+    "H04": "0x72057e57C00BbB1EB3BEE96c3D989b16e9d106F2",
+    "H05": "0x71fB590845f3A0E4250CC16e3757ac4D16e7641E",
+    "H06": "0x5D515019a9A61229d9dF368175136B7B8BDdc5D3",
+    "H07": "0x7D7325DA2a50bb5A152E2A60EE6A3Cbb8d169111",
+    "H08": "0x312aB1B698eDe3C79e1a05beE685CEe05DbD0c9D",
+    "H09": "0x316e4890A788d477B4fA91C5EC184f2A74015Fe9",
+    "H10": "0xBB350888605c1F6A6ba76cFC8fB3C270944C7a77",
+    "oracle": "0x19415f1f755338593c1EbbA719f93Ff633DD606D",
+    "paymentRecorder": "0x9021BDeBFd5022a9F0bA2eD5459d403c76384CF2",
+    "keeper": "0x86442122D5B13C73E9B4D1F47abD556fdFd1e76F"
+  },
+  "privateConfig": ".local/secrets/sepolia.env",
+  "resume": ".\\scripts\\run-sepolia.ps1"
+}

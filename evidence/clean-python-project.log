@@ -1,0 +1,18 @@
+Obtaining file:///C:/Users/LENOVO/Documents/ChatGPT/Blockchain/community-energy-vault
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: community-energy-vault
+  Building editable for community-energy-vault (pyproject.toml): started
+  Building editable for community-energy-vault (pyproject.toml): finished with status 'done'
+  Created wheel for community-energy-vault: filename=community_energy_vault-1.0.0-0.editable-py3-none-any.whl size=1517 sha256=ec4d3b9776dbbfb78212c46b855eae860bc687ccaf724ff75b6c4b91461fb5e8
+  Stored in directory: C:\Users\LENOVO\AppData\Local\Temp\pip-ephem-wheel-cache-k1ndf5on\wheels\7d\7d\ab\8f1cdd6ae0c53f15145e0c47bb57e46a9b8880cb974b8ee9d0
+Successfully built community-energy-vault
+Installing collected packages: community-energy-vault
+  Attempting uninstall: community-energy-vault
+    Found existing installation: community-energy-vault 1.0.0
+    Uninstalling community-energy-vault-1.0.0:
+      Successfully uninstalled community-energy-vault-1.0.0
+Successfully installed community-energy-vault-1.0.0
+

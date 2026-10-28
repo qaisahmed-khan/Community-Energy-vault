@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "scenarios": {
+    "G1": {
+      "ok": true,
+      "deployment": "c84ffd44-4ab7-4a02-aee2-2f6530d0e0b5",
+      "block": "1017",
+      "vaultCents": "400",
+      "reservedCents": "0",
+      "receiptsCents": "400",
+      "payoutsCents": "0",
+      "invariants": [
+        "cash conservation",
+        "reservation bounds",
+        "invoices",
+        "monthly arithmetic",
+        "annual credits",
+        "largest remainders",
+        "payout sums"
+      ]
+    },
+    "G4-7": {
+      "deployment": "e24bb73d-5ca1-4226-ad24-558e2002fa7d",
+      "status": 3,
+      "export": "scenario-governance-7.json"
+    },
+    "G4-8": {
+      "deployment": "b16a8601-f340-491f-962d-a5926ab25e6c",
+      "status": 4,
+      "export": "scenario-governance-8.json"
+    },
+    "G5": {
+      "ok": true,
+      "deployment": "168fc9c9-439c-4884-8b20-6bdfdb84d922",
+      "block": "1064",
+      "vaultCents": "0",
+      "reservedCents": "0",
+      "receiptsCents": "0",
+      "payoutsCents": "0",
+      "invariants": [
+        "cash conservation",
+        "reservation bounds",
+        "invoices",
+        "monthly arithmetic",
+        "annual credits",
+        "largest remainders",
+        "payout sums"
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+# Community Energy Vault
+
+Ten fixed households share simulated community energy. A non-upgradeable Solidity contract calculates invoices, tracks confirmed simulated euro receipts, reserves proportional annual payouts and enforces eight-of-ten governance. It never transfers euros, ETH or tokens.
+
+Status: **INCOMPLETE** under strict blueprint acceptance. The local prototype passes 14 contract + 30 Python/UI tests and clean rebuild checks. Sepolia RPC/funding/evidence and the documented upstream transitive-prerelease policy exception remain unresolved; see `docs/acceptance.md`.
+
+## Start on Windows
+
+Install Node 24 (including npm) and Python 3.12+. From this directory:
+
+```powershell
+.\scripts\bootstrap.ps1
+.\scripts\run-local.ps1
+```
+
+Open <http://127.0.0.1:8501>. Startup preserves the current deployment and checks the project-owned node. An explicit `-Fresh` creates a separate deployment, retaining existing manifests and evidence. Disposable Hardhat development keys are used only locally.
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m cev.cli doctor
+python -m cev.cli demo --network local --scenario golden --fresh
+python -m cev.cli verify
+.\scripts\check.ps1
+```
+
+`check.ps1` compiles, runs contract/Python/property/integration/AppTest checks, creates a fresh G2 demonstration and saves `evidence/local-summary.json`. It returns nonzero on failure. Use `scripts/stop-local.ps1` to stop only verified project-owned helpers. Never delete `.local` to resolve a timeout: it contains recovery material and private commitments.
+
+## Exact examples
+
+```powershell
+python -m cev.cli settle-month --period 0 --use-wh '[100000,100000,100000,100000,100000,100000,145000,100000,100000,100000]' --intent g1-month
+python -m cev.cli pay --period 0 --household 6 --amount 400 --intent g1-partial
+python -m cev.cli simulate --year 2027 --seed 150
+python -m cev.cli annual-prepare --year 2027
+python -m cev.cli annual-payouts --year 2027 --household 0
+python -m cev.cli annual-close --year 2027
+python -m cev.cli governance-demo --yes 8
+python -m cev.cli export --output evidence/export.json
+```
+
+G1 examples need a new deployment; G2 uses its own fresh deployment. `--help` documents every command. Use the same `--intent` to retry a business request. A changed payload needs a new explicit intent. A failed simulated payment or payout never submits a transaction.
+
+## Sepolia
+
+Public completion is pending. Separate random public-demo accounts and public funding addresses are in `evidence/sepolia-pending.json`. Keys are private under `.local/secrets`; never publish them.
+
+Set `CEV_SEPOLIA_RPC_URL` in `.local/secrets/sepolia.env` to an HTTPS Sepolia endpoint; obtain faucet test ETH for the thirteen addresses. Run:
+
+```powershell
+.\scripts\run-sepolia.ps1
+```
+
+This checks chain 11155111 and estimated gas balances, deploys the tested bytecode, resumes G2 and waits for the real governance deadline. No mainnet fallback or token purchase is implemented. Dashboard interaction on Sepolia still needs to be demonstrated after funding. Optional source verification with explorer credentials is not yet automated.
+
+## Evidence and reading
+
+- `evidence/local-summary.json`: actual verification run, counts and contract manifest.
+- `evidence/local-golden-*.json`: confirmed local transaction hashes, decoded events and reconciliation.
+- `docs/documentation.md`: architecture, setup, code walkthrough and deviations.
+- `docs/security-review.md`: triaged five-column review.
+- `docs/report-draft.md`: evidence-based scientific draft with verified primary references.
+- `docs/demo-guide.md`: presentation sequence and exact expected numbers.
+- `docs/acceptance.md`: honest acceptance matrix and remaining work.
+
+Fine-grained synthetic meter traces, salts, signed transactions and keys stay private. On-chain household outcomes and ballots are public. Demonstrator custody does not establish independent household consent. This is a teaching prototype, not a calibrated energy model or production payment system.

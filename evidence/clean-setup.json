@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "step": "python-lock",
+      "exitCode": 0
+    },
+    {
+      "step": "python-project",
+      "exitCode": 0
+    },
+    {
+      "step": "python-import",
+      "exitCode": 0
+    },
+    {
+      "step": "npm-ci",
+      "exitCode": 0
+    },
+    {
+      "step": "contract-build",
+      "exitCode": 0
+    },
+    {
+      "step": "contract-tests",
+      "exitCode": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "community-energy-vault"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = ["web3", "eth-account", "streamlit", "numpy", "pandas", "plotly", "pydantic", "python-dotenv", "filelock"]
+[project.optional-dependencies]
+docs = ["reportlab==4.4.9", "lxml==6.1.1"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A[1 Client: Streamlit] --> B[2 Application: Python service + Solidity]
+ B --> C[3 Consensus: local mining / Sepolia]
+ C --> D[4 Ledger: contract storage + events]
+ D --> E[5 Nodes and network: JSON-RPC]
+ B --- F[Private SQLite + raw meter traces]

@@ -1,0 +1,1 @@
+"""Community Energy Vault prototype."""

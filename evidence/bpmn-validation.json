@@ -1,0 +1,6 @@
+{
+  "valid": true,
+  "schema": "OMG BPMN 2.0 XSD",
+  "processes": 2,
+  "source": "docs/process.bpmn"
+}

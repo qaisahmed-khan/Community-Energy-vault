@@ -1,0 +1,33 @@
+{
+  "deployment_uuid": "eda7c59f-96d5-40fa-84c5-a1ad7c4728b3",
+  "network": "local",
+  "chainId": 31337,
+  "address": "0x7088834A250487089812560ed9BAEad0C5f0bC68",
+  "txHash": "0x3757226a8672ebb84690e46e7c47165619e510cf78f39416b00d5b53d38e8ee0",
+  "blockNumber": 699,
+  "blockHash": "0x723f854bb704830302a37f87ae8449d26eb308a340e804eaea6fc09eb6ef3b28",
+  "abiHash": "c8689ed242133c005499b768560908a0eedbe4162ecf36c5b18febda632fac3c",
+  "bytecodeHash": "743f22b58e9b6ef9e0d3f8b52d98a3cb3eb24ba6cb23e0b41f6b2470fd1c64a3",
+  "runtimeHash": "419e8615e258f1c5c436ba8962100764d3caf216ce50e430a5e201cd756a1139",
+  "compiler": "0.8.28",
+  "optimizer": 200,
+  "evmVersion": "paris",
+  "viaIR": true,
+  "members": [
+    "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+    "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+    "0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc",
+    "0x976EA74026E726554dB657fA54763abd0C3a0aa9",
+    "0x14dC79964da2C08b23698B3D3cc7Ca32193d9955",
+    "0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f",
+    "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720"
+  ],
+  "operators": {
+    "oracle": "0xBcd4042DE499D14e55001CcbB24a551F3b954096",
+    "paymentRecorder": "0x71bE63f3384f5fb98995898A86B02Fb2426c5788",
+    "keeper": "0xFABB0ac9d68B0B445fB7357272Ff202C5651694a"
+  }
+}
