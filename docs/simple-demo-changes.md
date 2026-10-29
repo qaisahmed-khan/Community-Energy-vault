@@ -1,0 +1,11 @@
+# Presenter revision, 29 October 2026
+
+The user requested a simpler demonstration with controls for per-household generated readings, monthly settlement and a final yearly distribution. They explicitly chose simulated monthly **use**; credits remain allowance minus use.
+
+The default interface now has three tabs, with local signers chosen automatically. Generating readings automatically selects monthly settlement; completing the months selects yearly payouts. Tab selection remains stable after payment and ledger checks. Controls include ten household averages, five scenario presets, overall usage, month-to-month random variation, a reproducible seed and optional winter/summer demand. Users can edit individual future months. Generated plans are persisted privately and settled months stay locked. New demos create separate deployments without deleting previous records.
+
+Monthly actions submit one reading transaction and separate, capped invoice receipts. Stable deployment-scoped intent IDs permit safe retries. Finishing a year reconciles collections, reserves proportional allocations, confirms every positive payout and closes the year. The original contract and its authorization checks are unchanged. Advanced tools preserves the seven detailed views and voting/correction functions.
+
+The yearly view reads confirmed snapshots after preparation/close, and keeps the final money, credit price and household payout table visible after the live vault empties. The example is €72 / 360 credits = €0.20 per credit: H01 240 credits -> €48; H02 120 credits -> €24. One credit is one kWh; stored values remain integer Wh/cents. Fraction arithmetic explains the credit value, while the contract's largest-remainder algorithm allocates exact whole-cent shares. No positive credits means retained funds and no division by zero.
+
+Verification: full check completed with 14 contract and 39 Python/UI tests passing, zero failures/errors/skips. The UI journey generates the clear example, settles January and the remaining months, pays/closes the year, and checks that the final €72/360/€0.20 figures remain visible. Generation and monthly receipt timeout/retry tests run against the real local EVM. Public Sepolia status remains pending.

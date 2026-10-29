@@ -7,7 +7,7 @@ class Batch(BaseModel):
     source: str = 'GOLDEN_FIXTURE'
 
     def validated_values(self):
-        if self.source not in ('SIMULATOR','GOLDEN_FIXTURE') or any(x<0 or x>5_000_000 for x in self.useWh):
+        if self.source not in ('SIMULATOR','GOLDEN_FIXTURE','DEMO_GENERATOR') or any(x<0 or x>5_000_000 for x in self.useWh):
             raise ValueError('Invalid source or meter bound (0..5,000,000 Wh)')
         return self.useWh
 

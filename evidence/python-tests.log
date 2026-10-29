@@ -1,3 +1,16 @@
-..............................                                           [100%]
-30 passed in 49.90s
+.......................................                                  [100%]
+============================== warnings summary ===============================
+tests/test_dashboard.py::test_simple_controls_to_paid_year
+tests/test_dashboard.py::test_simple_controls_to_paid_year
+tests/test_dashboard.py::test_simple_controls_to_paid_year
+tests/test_dashboard.py::test_simple_controls_to_paid_year
+tests/test_dashboard.py::test_simple_controls_to_paid_year
+tests/test_dashboard.py::test_simple_controls_to_paid_year
+tests/test_dashboard.py::test_simple_controls_to_paid_year
+  C:\Users\LENOVO\Documents\ChatGPT\Blockchain\community-energy-vault\.venv\Lib\site-packages\streamlit\elements\lib\built_in_chart_utils.py:620: Pandas4Warning: The inplace keyword in DataFrame.reset_index is deprecated and will be removed in a future version (PDEP-8).
+  See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+    df.reset_index(inplace=True)  # noqa: PD002
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+39 passed, 7 warnings in 106.93s (0:01:46)
 

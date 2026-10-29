@@ -10,7 +10,7 @@
 | Complete lifecycle | Partial/failed receipt, reserved/failed/full payout, annual freeze, prior debts, 7/8 votes, correction locks and January activation tested | Governance/activation pending |
 | Real local application | Seven Streamlit views; AppTest reads all views and submits invalid/valid readings to a real EVM; browser chart review saved as JPEG | Dashboard Sepolia interaction pending |
 | Public deployment | Separate random accounts and public funding list prepared; network/bytecode/preflight guards implemented | No configured HTTPS endpoint or faucet funding; no claimed public hash |
-| Tests and security | Final `local-summary.json`: 14 contract + 30 Python tests, zero failures/errors/skips; typed access checks for all writes; self-review | Hardhat's upstream Zod development-tool advisory triaged; public environment not audited |
+| Tests and security | Revised `local-summary.json`: 14 contract + 39 Python tests, zero failures/errors/skips; typed access checks for all writes; new generation controls, monthly automation, payout formula and presenter UI tested | Hardhat's upstream Zod development-tool advisory triaged; public environment not audited |
 | Course artifacts | Two schema-validated BPMN processes and SVG/PDF exports, editable five-layer architecture, report draft with 11 verified primary references, security review and demo guide | Report expressly labels pending public evidence |
 | User handoff | Localhost app, owned PID record, README start/check/resume commands and redacted scenario exports | Single public resume command provided |
 

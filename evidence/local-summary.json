@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-10-28T13:26:13.647308+00:00",
+  "timestamp": "2026-10-29T07:04:38.481561+00:00",
   "python": "3.12.14",
   "node": "v24.22.1",
   "commands": [
@@ -70,20 +70,20 @@
   ],
   "status": "LOCAL_CHECKS_PASSED",
   "pythonTests": {
-    "tests": 30,
+    "tests": 39,
     "failures": 0,
     "errors": 0,
     "skipped": 0
   },
   "contractTests": 14,
   "manifest": {
-    "deployment_uuid": "302dfa5d-faee-4281-b498-4049799fc4c9",
+    "deployment_uuid": "b1f193d0-a7e4-41ac-a721-b8b8511b7b6c",
     "network": "local",
     "chainId": 31337,
-    "address": "0xE7A55960131dC9b91883D411B2e8a8f4213b2fc6",
-    "txHash": "0xb60b53107c26edcead721455bb3c242a0a931417898f0931831e2f9d5c4a2e2b",
-    "blockNumber": 974,
-    "blockHash": "0x98b3d1c8ff3c6b5a05549e9eae5f9b53713caf5d0fd2ef35713967e7d47ae831",
+    "address": "0x5d81b61D098E1646A16aEfE07E53AAd56792CcD7",
+    "txHash": "0xa55c1e280e4534fef45152b4b64b55273354f04ff51a6e6d2b61fec9a903bb72",
+    "blockNumber": 1675,
+    "blockHash": "0x8a0910106021e4e6836d8cac7ad79f157412273e3132d54780ecde6a79544b07",
     "abiHash": "c8689ed242133c005499b768560908a0eedbe4162ecf36c5b18febda632fac3c",
     "bytecodeHash": "743f22b58e9b6ef9e0d3f8b52d98a3cb3eb24ba6cb23e0b41f6b2470fd1c64a3",
     "runtimeHash": "419e8615e258f1c5c436ba8962100764d3caf216ce50e430a5e201cd756a1139",
@@ -110,8 +110,8 @@
     }
   },
   "invariants": {
-    "block": 1014,
-    "deployment": "302dfa5d-faee-4281-b498-4049799fc4c9",
+    "block": 1715,
+    "deployment": "b1f193d0-a7e4-41ac-a721-b8b8511b7b6c",
     "invariants": [
       "cash conservation",
       "reservation bounds",

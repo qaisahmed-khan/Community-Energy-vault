@@ -7,7 +7,7 @@ from pathlib import Path
 from filelock import FileLock
 from web3 import Web3
 from .chain import Chain, hexstr
-from .config import ROOT, SECRETS, CONFIG
+from .config import ROOT, SECRETS, CONFIG, LOCAL
 from .models import Batch
 from .storage import dumps, now,decimalize
 from .accounting import charge, shares, GOLDEN
@@ -86,8 +86,16 @@ class Service:
                 for r in data['hours']: validate_hour(r)
                 if data['monthly'][str(period%12)]!=values: raise ValueError('Monthly vector differs from validated raw trace')
                 raw=paths[-1].read_bytes()
+            if source=='DEMO_GENERATOR':
+                plan_path=LOCAL/'demo'/self.namespace/f'{2027+period//12}.json'
+                if not plan_path.exists(): raise ValueError('Generate household readings first')
+                plan=json.loads(plan_path.read_text())
+                if plan['monthly'][period%12]!=values: raise ValueError('Readings differ from the saved demo plan')
             version=self.c.functions.activeRuleVersion().call()
             canonical={'schema':1,'deployment':self.namespace,'period':period,'expectedRuleVersion':version,'members':self.chain.manifest['members'],'useWh':values,'source':source,'simulatorHash':hashlib.sha256((ROOT/'src/cev/simulator.py').read_bytes()).hexdigest(),'configHash':hashlib.sha256(dumps(CONFIG).encode()).hexdigest(),'rawSha256':hashlib.sha256(raw).hexdigest()}
+            if source=='DEMO_GENERATOR':
+                canonical['generatorConfig']=plan['config']
+                canonical['generatorCodeHash']=hashlib.sha256((ROOT/'src/cev/demo.py').read_bytes()).hexdigest()
             salt=secrets.token_bytes(32)
             payload={'canonical':canonical,'salt':salt.hex(),'hash':hexstr(Web3.keccak(salt+dumps(canonical).encode()))}
             commit_path.write_text(dumps(payload))

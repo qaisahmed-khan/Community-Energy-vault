@@ -1,0 +1,270 @@
+{
+  "deployment": {
+    "deployment_uuid": "3ef2c31e-85f7-463d-be42-1357fe2371a8",
+    "network": "local",
+    "chainId": 31337,
+    "address": "0x113e904D782F5C518715ABADdB6D33424743e37e",
+    "txHash": "0x0aef2f90a99f7b562bc401788b2a2fc62916a70637d3656b53725dd991e268b7",
+    "blockNumber": 1760,
+    "blockHash": "0x97c106e8408e9252adb45bec2b214e5ca3c39d365983e6474fcfaba659f68818",
+    "abiHash": "c8689ed242133c005499b768560908a0eedbe4162ecf36c5b18febda632fac3c",
+    "bytecodeHash": "743f22b58e9b6ef9e0d3f8b52d98a3cb3eb24ba6cb23e0b41f6b2470fd1c64a3",
+    "runtimeHash": "419e8615e258f1c5c436ba8962100764d3caf216ce50e430a5e201cd756a1139",
+    "compiler": "0.8.28",
+    "optimizer": 200,
+    "evmVersion": "paris",
+    "viaIR": true,
+    "members": [
+      "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+      "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+      "0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc",
+      "0x976EA74026E726554dB657fA54763abd0C3a0aa9",
+      "0x14dC79964da2C08b23698B3D3cc7Ca32193d9955",
+      "0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f",
+      "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720"
+    ],
+    "operators": {
+      "oracle": "0xBcd4042DE499D14e55001CcbB24a551F3b954096",
+      "paymentRecorder": "0x71bE63f3384f5fb98995898A86B02Fb2426c5788",
+      "keeper": "0xFABB0ac9d68B0B445fB7357272Ff202C5651694a"
+    }
+  },
+  "source": "confirmed contract views projected by the running dashboard",
+  "block": "1844",
+  "year": 2027,
+  "closed": true,
+  "poolCents": "7200",
+  "totalPositiveCreditWh": "360000",
+  "whPerDisplayedCredit": 1000,
+  "eurosPerCredit": "0.20",
+  "householdPayoutCents": [
+    "4800",
+    "2400",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "payoutConfirmed": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "liveVaultCents": "0",
+  "transactions": [
+    {
+      "method": "settleMonth",
+      "hash": "0x5daf5bac6bdccff4e781c7844de505d2068b7660556650076b4bdfba62c0b2bc",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0xb7e33ea134d875409c4b2701a9eb702a87e028a9d5e4440b324d861a033ba7e2",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x1f4175b95f6d2d354b79512b7c755e4ac4dbd3ab1c6339176ddfd9bc542a7382",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0x73c16c99f09f8cb770135baaf0cb5310d8f478bdf49f61ef046b40e84a4a6212",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x9b0d9ba73b29d8613f1b08b21563ef909ffe9c86065e0effca21017d463b78c5",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x029e9cc18bad2b5e7f897c746b276a8c68ee6377111d534c4a148113501213bc",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0xa3abe82f778b57dfc9ea170792a617f84f97913a2464884c034af840cc39cc8b",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x0820e5894e6bd3ff8de5d9d8ff06ce871ed11cd6e37c10e0d0cf5876a5dfee2f",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x3ee6fef30a02c808b06de70849ac9ea91240c6bb49aa09212c48ca80e4ecee27",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0x5f698ddaeaddca8ec8e5d328c6fc1afad85bbefd5150a9ded78d2fa6132db88d",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x14952a4636c548826ef222d87c885e891b9c5713604e985eddf8b286b073e85b",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x27ecb56c068f261a1c29d0218361c5b0447ff345c4922ca8d9d24e1824ee2fb1",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0x64157100e97f57ed0b270f1f60e3392db962e80bd656e25517cbdae6be0dc658",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0xde9f8bd7eacc0d588943a73e12dfd19b0a75e913637056ab0f571b4283a0d411",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x250c0ba1519825f1adbc6a77f9823b9d222323e2fb8aad16d02c967d382514c7",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0x8ba47817fa9e36df387f16398b4b39f91daa3969b738070229b65c0ef303ee9b",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x0f00651078a7489663bdd9d971d98a556ee8313ec2742a5ccdfcdbeea6c291a5",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x22e83f24ce66f03a3187326950b18d626bb307c054582375c76de148c86e62b9",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0x85361a78394828fe048af0d71237cdbc721fa7bc035a2bb7a7b25bbfa494b16c",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x7d4bdfc7f2ef86ae3448983ab36b1162965557eae3834df08a42ec615898f576",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0xc4b5d31c9892dd975e8402e09c17002d4180ab04586aa36a92afc6a53df8e600",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0xe1dab9e0a46338b13e82386413de135c9c09cd6bd2f19a9cb9bce655c485daec",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0xe85f9b7f013fc35cc102536d6d64205dbf9dc667183d8475d1bcfa5287eb7a96",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x4b9e9d3273bfaf0d717ff868aa8c4a229d3057ceadab59140f6f132a15b17f6e",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0x5c0ce470de9171837bce8240174460eff51ac42b48b3f5b6f368572b9fecfaca",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x1869f2531d587a4ab8d5d8369cc16c63f8effd287b5a142ce50c53b69eea64fa",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x304e4606523ad747df44affad1eb89351871ce59622bcde0c2ffb4d9f694f28e",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0x0976df25ff499dfbc00c2a3bf25db1f34bb59a44dfdc143bd03eec0fbf20d415",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x6740ec08cfb9dcdce29f3e19a6f67d8fe0c795ce21550d7485bae5e06332cb65",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0xb83ae791b5c35e8232feba6dad8848418b1484ad7da6ef239582a4db39c5fe7b",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0x4f4887fb7cf78598fa1df59007d725cf2cff9108323f8d0b7e5d761b1b12614a",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x565e50a01a36404aa46041e39dc3e3e2eceb6861f811c253af12dc5b79094217",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0xd70e697c87d83ced750e042ba5feba3edd1687c8ea4b9f829e59edf628f7acd6",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "settleMonth",
+      "hash": "0xd7f3a1cc66af4e61206dcbc52a968eb296afbddc1019868ce89690b0af828f36",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0xf29a2ca69d7d09334719377bc7c8bc547bb8c279ab9ac6471baf5f73ee14494f",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayment",
+      "hash": "0x0985a7a996cb06559733028a7a51f4f341dd7e653c75d4675354e7096c1015e3",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "prepareAnnualClose",
+      "hash": "0x1907486bb33fc3236f7051f228100e5edc7e398ca3b76f1ea7a7a6e7a76ce895",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayout",
+      "hash": "0x9c24c966cd5fcdb19f7f058b6acd874f67a27760ecdce513663ad41d6b6fde92",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "recordPayout",
+      "hash": "0x8c50c1df1fa464e7d5283240016571c8a332da3822983fb6a3c85829d04d451a",
+      "state": "CONFIRMED"
+    },
+    {
+      "method": "finishAnnualClose",
+      "hash": "0x45c9e4dbc12173e3fa8ebe302ba87b9197d0af2e4185d44472c39fcb31b2f461",
+      "state": "CONFIRMED"
+    }
+  ]
+}

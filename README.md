@@ -2,7 +2,7 @@
 
 Ten fixed households share simulated community energy. A non-upgradeable Solidity contract calculates invoices, tracks confirmed simulated euro receipts, reserves proportional annual payouts and enforces eight-of-ten governance. It never transfers euros, ETH or tokens.
 
-Status: **INCOMPLETE** under strict blueprint acceptance. The local prototype passes 14 contract + 30 Python/UI tests and clean rebuild checks. Sepolia RPC/funding/evidence and the documented upstream transitive-prerelease policy exception remain unresolved; see `docs/acceptance.md`.
+Status: **INCOMPLETE** under strict original-blueprint acceptance. The revised local prototype passes 14 contract + 39 Python/UI tests. Sepolia RPC/funding/evidence and the documented upstream transitive-prerelease policy exception remain unresolved; see `docs/acceptance.md`.
 
 ## Start on Windows
 
@@ -14,6 +14,18 @@ Install Node 24 (including npm) and Python 3.12+. From this directory:
 ```
 
 Open <http://127.0.0.1:8501>. Startup preserves the current deployment and checks the project-owned node. An explicit `-Fresh` creates a separate deployment, retaining existing manifests and evidence. Disposable Hardhat development keys are used only locally.
+
+## Simple presentation: no terminal commands after startup
+
+The app opens in **Simple demo**, with three tabs. Use **Start a new demo** for a separate clean 2027 contract, then:
+
+1. Choose **Clear payout example** (or adjust H01-H10, usage scale, monthly variation, seed and seasonal usage). Click **Generate household readings**.
+2. Click **Settle January** to explain one month, then **Settle all remaining months**. Each action calculates credits/bills on chain and records simulated invoice collections with the proper separate signer.
+3. Click **Finish year and pay households**. The final table stays on 2027 and shows each household's credits, share, payout and payment status.
+
+The clear example gives **€72 ÷ 360 positive credits = €0.20 per credit**. H01 has 240 credits and gets €48; H02 has 120 and gets €24. One displayed credit is one kWh. Credits still mean allowance minus use, netted over the year. Whole-cent allocation uses exact proportions and largest remainders.
+
+Generation controls create synthetic monthly **usage**, not household solar output or an hourly physics model. Settled months are locked; regeneration affects only future months. You can edit an unsettled month's readings. Zero positive credits means no distribution and retained vault cash. **Advanced tools** retains the original seven views, role selectors and governance controls.
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
