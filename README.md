@@ -1,5 +1,28 @@
 # Community Energy Vault
 
+## Public project overview
+
+**Community Energy Vault** is an academic proof of concept for transparent energy-credit accounting in a community of ten households. It simulates monthly consumption, calculates charges and credits, records simulated euro receipts, distributes eligible annual payouts, and demonstrates an eight-of-ten governance rule.
+
+**This repository is public source code, not a hosted website.** To interact with the dashboard, run the application locally using the Windows setup instructions below. Publishing the GitHub repository does not expose a live dashboard.
+
+**Current implementation:** Python + Streamlit + SQLite, with Solidity smart contracts on a local Hardhat/EVM blockchain. The public Sepolia deployment is **not yet complete**. This checked-in codebase is **not** an Algorand implementation.
+
+### See the project without installing anything
+
+- [Dashboard preview](evidence/dashboard-overview.jpg) and [year-end settlement preview](evidence/simple-yearly-settlement.jpg)
+- [Architecture diagram (PDF)](docs/architecture.pdf) and [business-process diagram (PDF)](docs/process.pdf)
+- [Presentation walkthrough](docs/demo-guide.md) and [implementation documentation](docs/documentation.md)
+- [Acceptance status and remaining work](docs/acceptance.md)
+- [Recorded local test results](evidence/local-summary.json) and [security limitations](docs/security-review.md)
+
+![Locally running Community Energy Vault dashboard](evidence/dashboard-overview.jpg)
+
+**Demonstration boundaries:** All household usage and euro collections are simulated. No real electricity, bank funds, ETH, or tokens are transferred. Fine-grained meter truth and receipt authenticity remain trusted inputs; ballots are not permanently anonymous. The evidence in this repository demonstrates the local prototype, **not** a verified public-chain deployment or production security audit.
+
+To share this project, send the repository link:
+https://github.com/qaisahmed-khan/Community-Energy-vault
+
 Ten fixed households share simulated community energy. A non-upgradeable Solidity contract calculates invoices, tracks confirmed simulated euro receipts, reserves proportional annual payouts and enforces eight-of-ten governance. It never transfers euros, ETH or tokens.
 
 Status: **INCOMPLETE** under strict original-blueprint acceptance. The revised local prototype passes 14 contract + 39 Python/UI tests. Sepolia RPC/funding/evidence and the documented upstream transitive-prerelease policy exception remain unresolved; see `docs/acceptance.md`.
